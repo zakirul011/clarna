@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="57.852" height="57.852" viewBox="0 0 57.852 57.852">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_557" data-name="Rectangle 557" width="57.852" height="57.852" fill="#e12058"/>
+    </clipPath>
+  </defs>
+  <g id="fearute-icon-4" transform="translate(-53.228 2)">
+    <g id="Group_1078" data-name="Group 1078" transform="translate(53.228 -2)">
+      <g id="Group_1077" data-name="Group 1077" transform="translate(0)" clip-path="url(#clip-path)">
+        <path id="Path_1365" data-name="Path 1365" d="M27.483,0A27.483,27.483,0,1,0,54.966,27.484,27.483,27.483,0,0,0,27.483,0m0,51.73A24.26,24.26,0,0,1,3.441,24.32H20.215V40.545l-6.274-7.057h2.748v-3.3H6.979l2.93,3.3,9.863,11.093,2.016,2.268L23.8,44.581,44.748,21.024H40.716l-17.2,19.351V33.489h3.9v-3.3h-3.9V24.32h3.9v-3.3H4.108A24.249,24.249,0,1,1,27.483,51.731" transform="translate(1.443 1.442)" fill="#e12058"/>
+      </g>
+    </g>
+  </g>
+</svg>

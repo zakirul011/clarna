@@ -1,0 +1,29 @@
+<svg id="g3183" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="53.058" height="53.058" viewBox="0 0 53.058 53.058">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="path3189" d="M0-682.665H53.058v53.058H0Z" transform="translate(0 682.665)"/>
+    </clipPath>
+  </defs>
+  <g id="g3185">
+    <g id="g3187" clip-path="url(#clip-path)">
+      <g id="g3193" transform="translate(0.777 31.966)">
+        <path id="path3195" d="M-521.238-140.948c-4.859.143-10.484-.566-10.56,1.7-.08,2.355,4.9.894,4.9,3.628,0,4.2-25.022,4.1-25.022,0,0-2.734,4.977-1.273,4.9-3.628-.077-2.262-5.7-1.554-10.56-1.7-4.367-.128-7.67-.528-7.576-2.262.153-2.828,12.4-1.124,12.4-3.677,0-2.64-5.2-.848-5.2-3.582,0-1.414,3.061-2.357,10.178-2.357" transform="translate(565.164 152.826)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+      <g id="g3197" transform="translate(34.907 31.966)">
+        <path id="path3199" d="M0,0C7.117,0,10.178.943,10.178,2.357c0,2.734-5.2.943-5.2,3.582,0,2.552,12.244.848,12.4,3.676.062,1.143-1.352,1.706-3.573,1.994" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+      <g id="g3201" transform="translate(18.039 12.489)">
+        <path id="path3203" d="M-53.547-81.751l-3.364,5.827A8.477,8.477,0,0,0-49.57-63.208a8.477,8.477,0,0,0,7.342-12.716L-49.57-88.64l-1.824,3.159" transform="translate(58.06 88.64)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+      <g id="g3205" transform="translate(26.529 32.128)">
+        <path id="path3207" d="M-55.171,0A5.314,5.314,0,0,1-59.82,2.684" transform="translate(59.82)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+      <g id="g3209" transform="translate(31.653 4.404)">
+        <path id="path3211" d="M-44.951,0l-3.276,5.674a3.782,3.782,0,0,0,3.276,5.674,3.782,3.782,0,0,0,3.276-5.674Z" transform="translate(48.739)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+      <g id="g3213" transform="translate(18.494 0.777)">
+        <path id="path3215" d="M-31.4,0l-2.288,3.964A2.642,2.642,0,0,0-31.4,7.928a2.642,2.642,0,0,0,2.288-3.964Z" transform="translate(34.05)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8"/>
+      </g>
+    </g>
+  </g>
+</svg>
